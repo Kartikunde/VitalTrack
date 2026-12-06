@@ -13,12 +13,6 @@ Works in any phone or desktop browser and can be added to the home screen.
   late dinner vs sleep, calorie balance, and a single "one thing to improve"
 - Editable goals, delete entries, delete account and all data
 
-## Files
-
-- `server.js` Express API, WebSocket server, insights engine, JSON storage (`data.json`)
-- `public/` the app (HTML, CSS, vanilla JS, no build step)
-- `test.js` end-to-end test: `npm test`
-
 ## Notes
 
 - Set `PORT` or `DATA_FILE` environment variables to change the port or storage file.
