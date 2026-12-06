@@ -12,9 +12,3 @@ Works in any phone or desktop browser and can be added to the home screen.
 - Insights engine: sleep vs goal, week-over-week change, activity vs next-night sleep,
   late dinner vs sleep, calorie balance, and a single "one thing to improve"
 - Editable goals, delete entries, delete account and all data
-
-## Notes
-
-- Set `PORT` or `DATA_FILE` environment variables to change the port or storage file.
-- For public hosting, put it behind HTTPS (the app switches to wss automatically).
-- Insights are wellness suggestions, not medical advice.
